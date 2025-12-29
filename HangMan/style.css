@@ -1,0 +1,118 @@
+:root{
+    --blue: rgb(89, 128, 255);
+    --purple: rgb(255, 100, 255);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(150deg, var(--blue), var(--purple));
+}
+
+.container{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 0;
+    border-radius: 20px;
+    padding: 50px 20px;
+    background-color: white;
+    box-shadow: 0 1px 20px rgba(0, 0, 0, 0.596);
+}
+
+.title{
+    filter: blur(2px);
+    font-size: 40px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: var(--purple);
+    margin-bottom: 20px;
+}
+
+.chance{
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 20px;
+}
+
+.image{
+    display: flex;
+    justify-self: center;
+    margin-bottom: 10px;
+}
+
+.word{
+    font-size: 30px;
+    margin-bottom: 40px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 5px;
+}
+
+.buttons{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    margin-bottom: 20px;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.alpha{
+    border: 0;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.alpha-used{
+    border: 0;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+    background-color: var(--purple);
+    transition: all 0.3s ease-in-out;
+}
+
+.alpha:hover{
+    transform: translateY(-5px);
+    background-color: var(--purple);
+}
+
+.correct{
+    font-size: 20px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    margin-bottom: 20px;
+}
+
+.play-again{
+    padding: 20px;
+    font-size: 20px;
+    border: 0;
+    border-radius: 20px;
+    width: 30%;
+    background-color: var(--purple);
+    transition: all 0.3s ease-in-out;
+}
+
+.play-again:hover{
+    transform: translateY(-6px);
+    background-color: var(--blue);
+}
